@@ -7,7 +7,7 @@ Using just a few lines of source code, interactive viewController transitions  <
 and custom resizable viewController presenations can be created, <br/>
 without the use of the cumbersome UIKit Transitioning API. 
 
-Learn more about how to [Customization](https://github.com/SebastianBoldt/Jelly/wiki/Customization) your Jelly-Presentations
+Learn more about how to [customize](https://github.com/SebastianBoldt/Jelly/wiki/Customization) your Jelly-Presentations
 
 <img src="https://github.com/SebastianBoldt/Jelly/blob/feature/2.0.0/Github/author.png?raw=true" width="400">
 
