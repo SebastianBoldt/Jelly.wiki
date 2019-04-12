@@ -1,6 +1,8 @@
 <img src="https://github.com/SebastianBoldt/Jelly/blob/master/Github/customization.png?raw=true" width="400">
 
-Jelly provides a set of objects that allow you to customize interactive and non-interactive transitions & presentations according to your needs without having to get into the depths of the UIKit Transitioning API. First of all here is full custom jelly presentation will all customizable properties so far.
+Jelly provides a set of objects that allow you to customize interactive and non-interactive transitions & presentations according to your needs without having to get into the depths of the UIKit Transitioning API. 
+
+The followig code shows a full custom jelly presentation with all customizable properties so far.
 
 ```swift
 let allCorners = [.layerMaxXMaxYCorner,.layerMaxXMinYCorner,.layerMinXMaxYCorner,.layerMinXMinYCorner]
@@ -35,8 +37,10 @@ let presentation = CoverPresentation(directionShow: .left,
 
 * `Size`
 
-Sizes are managed in Jelly using the `Size` type. The type provides two preconfigured sizes `.halfscreen` and `.fullscreen` which should be self-explanatory.  If you want to define your own custom width or height you can use the `.custom` state of the size enum. 
-Some presentation types expect a `PresentationType` object which is basically just a wrapper around width and height in form of `Size` objects.
+Sizes are managed in Jelly using the `Size` type. The type provides two preconfigured sizes `.halfscreen` and `.fullscreen` which should be self-explanatory.  
+
+If you want to define your own custom width or height you can use the `.custom` state of the `size` enum. 
+Some presentation types expect a `PresentationSize` object which is basically just a wrapper around width and height.
 
 ```swift
 public enum Size {
