@@ -1,4 +1,4 @@
-<img src="https://github.com/SebastianBoldt/Jelly/blob/feature/2.0.0/Github/customization.png?raw=true" width="400">
+<img src="https://github.com/SebastianBoldt/Jelly/blob/master/Github/customization.png?raw=true" width="400">
 
 Jelly provides a set of objects that allow you to customize interactive and non-interactive transitions & presentations according to your needs without having to get into the depths of the UIKit Transitioning API. First of all here is full custom jelly presentation will all customizable properties so far.
 
