@@ -1,4 +1,4 @@
-![Jelly-Animators: Elegant Viewcontroller Animations in Swift](https://github.com/SebastianBoldt/Jelly/blob/feature/2.0.0/Github/Jellyfish.png?raw=true)
+![Jelly-Animators: Elegant Viewcontroller Animations in Swift](https://github.com/SebastianBoldt/Jelly/blob/master/Github/Jellyfish.png?raw=true)
 
 Welcome to the Jelly wiki!
 
@@ -11,7 +11,7 @@ without the use of the cumbersome UIKit Transitioning API.
 
 Learn more about how to [customize](https://github.com/SebastianBoldt/Jelly/wiki/Customization) your Jelly-Presentations
 
-<img src="https://github.com/SebastianBoldt/Jelly/blob/feature/2.0.0/Github/author.png?raw=true" width="400">
+<img src="https://github.com/SebastianBoldt/Jelly/blob/master/Github/author.png?raw=true" width="400">
 
 Sebastian Boldt, https://www.sebastianboldt.com
 
